@@ -32,11 +32,10 @@ You can [try GitLens Pro for free](https://gitkraken.dev/register?product=gitlen
 
 [Workflows](#discover-powerful-workflows 'Jump to Discover Powerful Workflows')
 | [More Features](#more-features 'Jump to More Features')
-| [Labs](#gitkraken-labs 'Jump to GitKraken Labs')
 | [Pro](#ready-for-gitlens-pro 'Jump to Ready for GitLens Pro?')
 | [Support and Community](#support-and-community 'Jump to Support and Community')
 | [Contributing](#contributing 'Jump to Contributing')
-| [Contributors](#contributors- 'Jump to Contributors')
+| [Contributors](#contributors 'Jump to Contributors')
 | [License](#license 'Jump to License')
 
 # Discover Powerful Workflows

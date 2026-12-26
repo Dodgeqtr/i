@@ -33,7 +33,12 @@ jobs:
               run: pnpm audit --prod
 
             - name: TypeScript validation
-              run: pnpm exec tsc --noEmit
+              run: |
+                  pnpm exec tsc --noEmit -p tsconfig.node.json
+                  pnpm exec tsc --noEmit -p tsconfig.browser.json
+                  pnpm exec tsc --noEmit -p src/webviews/apps/tsconfig.json
+                  pnpm exec tsc --noEmit -p tests/e2e/tsconfig.json
+                  pnpm exec tsc --noEmit -p tsconfig.test.json
 
             - name: Build extension
               run: pnpm run build
