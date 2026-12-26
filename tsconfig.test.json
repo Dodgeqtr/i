@@ -2,6 +2,8 @@
 	"extends": "./tsconfig.base.json",
 	"compilerOptions": {
 		"incremental": false,
+		"jsx": "react",
+		"lib": ["dom", "dom.iterable", "es2023"],
 		"outDir": "out/tests",
 		"paths": {
 			"@env/*": ["./src/env/node/*"]
