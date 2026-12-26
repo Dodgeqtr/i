@@ -27216,6 +27216,7 @@
 	"packageManager": "pnpm@10.27.0",
 	"pnpm": {
 		"overrides": {
+			"ttf2woff2@5.0.0>node-gyp": "-",
 			"@types/vscode": "1.95.0",
 			"esbuild": "0.27.2",
 			"https-proxy-agent": "5.0.1",

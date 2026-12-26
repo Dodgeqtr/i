@@ -10,9 +10,11 @@ minimumReleaseAgeExclude:
     - ovsx@0.10.8
 
 patchedDependencies:
+    'ttf2woff2@5.0.0': patches/ttf2woff2@5.0.0.patch
     '@eamodio/eslint-lite-webpack-plugin@0.5.0': patches/@eamodio__eslint-lite-webpack-plugin@0.5.0.patch
 
 overrides:
+    'ttf2woff2@5.0.0>node-gyp': '-'
     '@types/vscode': '1.95.0'
     'esbuild': '0.27.2'
     'https-proxy-agent': '5.0.1'
