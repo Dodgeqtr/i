@@ -213,7 +213,7 @@ Quick access to many GitLens features. Also the home of GitKraken teams and coll
 
 - **Home** &mdash; Quick access to many features.
 - [**Cloud Patches `Preview`**](#cloud-patches-preview) &mdash; Privately and securely share code with specific teammates
-- [**Cloud Workspaces `Preview`**](#gitkraken-workspaces-preview) &mdash; Easily group and manage multiple repositories together, accessible from anywhere, streamlining your workflow.
+- [**Cloud Workspaces `Preview`**](#cloud-workspaces-preview) &mdash; Easily group and manage multiple repositories together, accessible from anywhere, streamlining your workflow.
 
 ### Source Control
 
